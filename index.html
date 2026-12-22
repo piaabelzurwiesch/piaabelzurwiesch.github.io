@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Anti-infective treatment outcomes and resistance evolution | Pia Abel zur Wiesch</title>
 <meta name="author" content="Pia Abel zur Wiesch">
-<meta name="description" content="Pia Abel zur Wiesch, Research Professor at the Norwegian Institute of Public Health. Research on tuberculosis, airway and respiratory infections, and hospital-acquired infections.">
+<meta name="description" content="Pia Abel zur Wiesch, Research Professor at the Norwegian Institute of Public Health and UiT The Arctic University of Norway. Research on anti-infective treatment and resistance.">
 <script type="application/ld+json">{
   "@context": "https://schema.org",
   "@type": "Person",
@@ -37,6 +37,38 @@
 <link rel="icon" href="assets/mark.svg" type="image/svg+xml">
 <link rel="stylesheet" href="assets/style.css">
 <script src="assets/site.js" defer></script>
+<style>
+#cv{padding-top:clamp(2rem,3vw,3.2rem)}
+#cv .sectiontop{gap:.8rem}
+#cv .sectiontop a{text-decoration-color:#a9bde6}
+.appointments{margin:1.45rem 0 0;border-bottom:1px solid var(--line)}
+.appointments div,.appointments dd{display:grid;gap:var(--gap);align-items:baseline}
+.appointments div{grid-template-columns:7rem 1fr;border-top:1px solid var(--line);padding:.95rem 0;break-inside:avoid}
+.appointments dt{color:var(--accent);font-size:.96rem;font-variant-numeric:tabular-nums;white-space:nowrap}
+.appointments dd{margin:0;grid-template-columns:40% 1fr;line-height:1.45;color:var(--fg);text-wrap:pretty}
+.appointments strong{font-weight:600;color:var(--ink)}
+#about p:first-child{margin-top:0}
+@media(min-width:801px) and (max-width:980px){
+  .pia nav{gap:1.6vw}
+  .pia .hero .actions{gap:.65rem}
+  .pia .hero .btn{padding-inline:.9rem;font-size:.93rem}
+}
+@media(max-width:800px){
+  .appointments div{grid-template-columns:6.25rem 1fr;gap:1rem}
+  .appointments dd{display:block}
+  .appointments strong{display:block;margin-bottom:.25rem}
+}
+@media(max-width:520px){
+  .appointments div{display:block}
+  .appointments dt{margin-bottom:.22rem}
+  .appointments{margin-top:1rem}
+  .pia .hero .actions{width:100%;gap:.6rem}
+  .pia .hero .btn{padding-inline:.8rem}
+}
+@media(max-width:359px){
+  .pia .hero .actions{flex-direction:column;align-items:stretch}
+}
+</style>
 <noscript><style>.people .visually-hidden{position:static;width:auto;height:auto;clip-path:none;white-space:normal;margin:2rem 0}.people .directory-links{display:none}@media(max-width:800px){header{position:relative;height:auto}.bar{display:block;padding:1rem 0}.bar #toggle{display:none}.bar #toggle+nav{display:flex;position:static;flex-flow:row wrap;box-shadow:none;padding:0;gap:.8rem;align-items:center;border:0}.bar nav a{font-size:.9rem}.bar nav .talk{padding:0;margin:0;border:0}}</style></noscript>
 </head>
 <body id="home" class="pia">
@@ -46,6 +78,7 @@
     <a class="brand" href="#home">Pia Abel zur Wiesch</a>
     <button id="toggle" type="button" aria-label="Navigation menu" aria-expanded="false" aria-controls="menu"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.7"><path class="lines" d="M2 5h20M2 12h20M2 19h20"/><path class="cross" d="M4 4l16 16M4 20 20 4"/></svg></button>
     <nav id="menu" aria-label="Main">
+      <a href="#cv">CV</a>
       <a href="#research">Research</a>
       <a href="#people">People</a>
       <a href="#publications">Publications</a>
@@ -58,8 +91,11 @@
   <section class="hero" aria-labelledby="headline">
     <div class="wrap">
       <h1 id="headline">Anti-infective <br>treatment outcomes <br>and resistance evolution</h1>
-      <p class="lead">My research focuses on how anti-infective drugs work across biological scales, from molecular interactions to population-level effects. I combine mathematical modelling with experimental and clinical data to understand treatment efficacy, the evolution of antimicrobial resistance and its spread.</p>
-      <div class="actions"><a href="#research" class="btn primary">Explore research</a><a class="btn secondary" href="https://no.linkedin.com/in/pia-abel-zur-wiesch-b011a958" rel="me">LinkedIn<svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8"><path d="M6 18 18 6M6.5 6H18v11.5"/></svg></a></div>
+      <p class="lead">I am a Research Professor at the Norwegian Institute of Public Health (NIPH) and at the University of Tromsø – The Arctic University of Norway (UiT). My research focuses on how anti-infective drugs work across biological scales, from molecular interactions to population-level effects. I combine mathematical modelling with experimental and clinical data to understand treatment efficacy, the evolution of antimicrobial resistance and its spread.</p>
+      <div class="actions">
+        <a href="#cv" class="btn primary">Academic CV<svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8"><path d="M12 4v16m-7-7 7 7 7-7"/></svg></a>
+        <a href="#research" class="btn secondary">Explore research</a>
+      </div>
     </div>
     <figure class="tb-figure">
       <svg class="tb-plate" viewBox="0 0 720 540" role="img" aria-labelledby="plate-title plate-desc">
@@ -81,6 +117,22 @@
       </svg>
       <figcaption>Meropenem (circled) binds to Ldt<sub>Mt2</sub>, an enzyme that helps build the bacterial cell wall. <a href="https://www.rcsb.org/structure/3VYP" aria-label="View the full meropenem and LdtMt2 structure at RCSB PDB, entry 3VYP">PDB 3VYP</a></figcaption>
     </figure>
+  </section>
+  <section id="cv" class="wrap" aria-labelledby="cv-title">
+    <div class="sectiontop">
+      <h2 id="cv-title">Academic appointments</h2>
+      <a href="https://no.linkedin.com/in/pia-abel-zur-wiesch-b011a958" rel="me">Full profile on LinkedIn <span aria-hidden="true">↗</span></a>
+    </div>
+    <dl class="appointments">
+      <div><dt>2021–present</dt><dd><strong>Norwegian Institute of Public Health</strong><span>Research Professor since 2022</span></dd></div>
+      <div><dt>2015–2026</dt><dd><strong>UiT The Arctic University of Norway</strong><span>Research Group Leader, part-time from 2020</span></dd></div>
+      <div><dt>2020–2021</dt><dd><strong>Pennsylvania State University</strong><span>Associate Professor of Biology and Huck Early Career Chair of Systems Pharmacology</span></dd></div>
+      <div><dt>2015–2020</dt><dd><strong>Centre for Molecular Medicine Norway (NCMM)</strong><span>Young Associate Investigator</span></dd></div>
+      <div><dt>2014–2017</dt><dd><strong>Yale School of Public Health</strong><span>Research Fellow, then Visiting Assistant Professor</span></dd></div>
+      <div><dt>2012–2014</dt><dd><strong>Harvard Medical School and Brigham and Women’s Hospital</strong><span>Research Fellow and Postdoctoral Research Fellow</span></dd></div>
+      <div><dt>2011–2012</dt><dd><strong>ETH Zürich</strong><span>Postdoctoral Fellow, Institute of Integrative Biology</span></dd></div>
+      <div><dt>2011</dt><dd><strong>ETH Zürich</strong><span>PhD, Institute of Integrative Biology</span></dd></div>
+    </dl>
   </section>
   <section class="content wrap" id="research" aria-labelledby="research-title">
     <h2 id="research-title">Pathogens and infections</h2>
@@ -659,20 +711,15 @@
   </section>
   <section class="content bio tinted" id="about" aria-labelledby="about-title">
     <div class="wrap two">
-    <div>
-      <h2 id="about-title">About me</h2>
-      <p>I am a research professor at the Norwegian Institute of Public Health in Oslo and a member of the Computational Pharmacology group at UiT in Tromsø. My training is in biochemistry and mathematical biology.</p>
-      <p>I combine laboratory measurements with pharmacokinetic and pharmacodynamic (PK/PD) models and clinical trial data. In the European <a href="https://cordis.europa.eu/project/id/733079">anTBiotic project</a>, I led a work package at UiT on tuberculosis drug development.</p>
-      <div class="links"><a href="https://no.linkedin.com/in/pia-abel-zur-wiesch-b011a958" rel="me">LinkedIn</a><a href="https://orcid.org/0000-0001-9420-9005">ORCID</a><a href="https://scholar.google.com/citations?user=YhVKwHgAAAAJ&amp;hl=en">Google Scholar</a></div>
-    </div>
-    <dl class="timeline" aria-label="Selected career milestones">
-      <div><dt>2015–2026</dt><dd><b>UiT The Arctic University of Norway</b>Group Leader, part-time from 2020</dd></div>
-      <div><dt>2020–2021</dt><dd><b>Penn State</b>Associate Professor of Biology and Huck Early Career Chair of Systems Pharmacology</dd></div>
-      <div><dt>2015–2020</dt><dd><b>Centre for Molecular Medicine Norway (NCMM)</b>Young Associate Investigator</dd></div>
-      <div><dt>2014–2017</dt><dd><b>Yale School of Public Health</b>Research Fellow, then Visiting Assistant Professor</dd></div>
-      <div><dt>2012–2014</dt><dd><b>Harvard Medical School and Brigham and Women’s Hospital</b>Research and postdoctoral fellowships</dd></div>
-      <div><dt>2011</dt><dd><b>ETH Zürich</b>PhD on the population dynamics of antibiotic resistance. ETH Medal for the dissertation.</dd></div>
-    </dl>
+      <div>
+        <h2 id="about-title">About me</h2>
+        <div class="links"><a href="https://no.linkedin.com/in/pia-abel-zur-wiesch-b011a958" rel="me">LinkedIn</a><a href="https://orcid.org/0000-0001-9420-9005">ORCID</a><a href="https://scholar.google.com/citations?user=YhVKwHgAAAAJ&amp;hl=en">Google Scholar</a></div>
+      </div>
+      <div>
+        <p>I work in Oslo and am a member of the Computational Pharmacology group at UiT in Tromsø. My training is in biochemistry and mathematical biology.</p>
+        <p>My dissertation on the population dynamics of antibiotic resistance received the ETH Medal.</p>
+        <p>I combine laboratory measurements with pharmacokinetic and pharmacodynamic (PK/PD) models and clinical trial data. In the European <a href="https://cordis.europa.eu/project/id/733079">anTBiotic project</a>, I led a work package at UiT on tuberculosis drug development.</p>
+      </div>
     </div>
   </section>
   <section class="content contact" id="contact" aria-labelledby="contact-title">
